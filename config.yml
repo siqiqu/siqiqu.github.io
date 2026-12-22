@@ -72,10 +72,10 @@ params:
   profileMode:
     enabled: true
     title: Siqi Qu
-    subtitle: |
+    subtitle:
       <p>
   Hello! I am currently a Postdoctoral Fellow at The Hong Kong Polytechnic University (PolyU), working under the supervision of <strong><a href="https://www.polyu.edu.hk/ama/profile/dfsun/" target="_blank">Prof. Defeng Sun</a></strong>.
-</p><br>
+     </p><br>
       <p>
        I obtained my Ph.D. in Mathematics through a double degree program at the University of Mannheim and the University of Groningen, supervised by  <strong><a href="https://www.wim.uni-mannheim.de/staudigl/" target="_blank">Prof. Mathias Staudigl</a></strong> and  <strong><a href="https://sites.google.com/rug.nl/peypouquet/home" target="_blank">Prof. Juan Peypouquet</a></strong>.
       </p><br>
