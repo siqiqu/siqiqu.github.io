@@ -25,7 +25,7 @@ menu:
 
 params:
 
-  description: "Siqi Qu - Ph.D. student in Mathematics at the University of Mannheim & University of Groningen."
+  description: "Siqi Qu - postdoc at the Hong Kong Polytechnic University."
   author: Siqi Qu
 
   DateFormat: "January 2006"
@@ -95,7 +95,7 @@ params:
 
   socialIcons:
     - name: Email
-      url: mailto:qu.siqi@uni-mannheim.de
+      url: mailto:siqi-ama.qu@polyu.edu.hk
     - name: CV
       url: CVSiqiQu.pdf
     - name: Google Scholar
